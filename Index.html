@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy for Munib</title>
+  <style>
+    :root {
+      --bg-color: #f8fafc;
+      --card-bg: #ffffff;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --accent-color: #2563eb;
+      --border-color: #e2e8f0;
+      --code-bg: #f1f5f9;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--text-primary);
+      background-color: var(--bg-color);
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      padding: 2.5rem 3rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+      border: 1px solid var(--border-color);
+    }
+
+    header {
+      border-bottom: 2px solid var(--border-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 1rem;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.5rem 1.5rem;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    .meta-grid p strong {
+      color: var(--text-primary);
+    }
+
+    section {
+      padding-bottom: 1.75rem;
+      margin-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 0.75rem;
+    }
+
+    p {
+      margin-bottom: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0.5rem 0 0.9rem 1.5rem;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    li strong {
+      color: var(--text-primary);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background-color: var(--code-bg);
+      color: var(--text-primary);
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+    }
+
+    a {
+      color: var(--accent-color);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 1rem 0.5rem;
+      }
+
+      .container {
+        padding: 1.5rem;
+        border-radius: 8px;
+      }
+
+      h1 {
+        font-size: 1.65rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Privacy Policy for Munib</h1>
+      <div class="meta-grid">
+        <p><strong>Effective Date:</strong> December 15, 2026</p>
+        <p><strong>Developer / Publisher:</strong> [Developer or Company Name]</p>
+        <p><strong>Application:</strong> Munib (<code>com.absolution.munib</code>)</p>
+        <p><strong>Contact Email:</strong> <a href="mailto:your-support-email@example.com">[your-support-email@example.com]</a></p>
+      </div>
+    </header>
+
+    <section id="overview">
+      <h2>1. Overview</h2>
+      <p>
+        Munib ("we", "our", or "the App") is an offline-first shop, billing, inventory, and party-ledger management mobile application. Your privacy is important to us. <strong>Munib stores your business data locally on your device</strong> and does not operate remote servers to collect, upload, or sell your personal or business records.
+      </p>
+    </section>
+
+    <section id="local-information">
+      <h2>2. Information You Enter and Store Locally</h2>
+      <p>
+        When you use Munib, all information you enter is stored locally on your device in an on-device SQLite database (<code>shop-manager.db</code>):
+      </p>
+      <ul>
+        <li><strong>Business Profile Information:</strong> Shop name, phone number, email address, street address, city, state, GSTIN, business type, and industry category.</li>
+        <li><strong>Product &amp; Inventory Records:</strong> Product names, categories, product photos you choose to attach, barcodes/SKUs, purchase and selling prices, GST rates, stock quantities, low-stock thresholds, unit conversions, and custom fields.</li>
+        <li><strong>Customer &amp; Supplier ("Party") Details:</strong> Party names, contact details (phone number, email, address, city, state), GSTIN, opening balances, credit terms, and ledger notes.</li>
+        <li><strong>Sales, Purchases &amp; Payment Records:</strong> Invoice and bill numbers, itemized products and quantities, taxes, discounts, payment methods, amounts paid/due, due dates, and transaction notes.</li>
+        <li><strong>App Preferences:</strong> Local notification preferences (low-stock alerts, due payment reminders, and overdue receivable reminders).</li>
+      </ul>
+      <p>
+        We do <strong>not</strong> have access to this data unless you explicitly choose to export and send a file to us for support.
+      </p>
+    </section>
+
+    <section id="device-permissions">
+      <h2>3. Device Permissions We Request</h2>
+      <p>
+        Munib only requests device permissions needed for specific user-initiated features:
+      </p>
+      <ul>
+        <li><strong>Camera:</strong> Used only when you choose to scan a product barcode or take a product photo. Audio/microphone recording is disabled and not used.</li>
+        <li><strong>Photos / Media Library &amp; Files:</strong> Used only when you choose an existing image from your device gallery for a product photo, or select a <code>.db</code> backup file to restore your database.</li>
+        <li><strong>Notifications (Optional):</strong> Used only to display local, on-device reminders for low stock, due payments, and overdue receivables if you enable notifications in <strong>More &rarr; Settings &rarr; Notifications</strong>.</li>
+      </ul>
+      <p>
+        You can grant, deny, or revoke any permission at any time through your device's system settings.
+      </p>
+    </section>
+
+    <section id="network-third-party">
+      <h2>4. Network Access, Analytics, and Third-Party Services</h2>
+      <ul>
+        <li><strong>No Cloud Collection:</strong> Munib does not transmit your business, customer, supplier, or sales data to our servers or any third-party analytics, advertising, or crash-reporting SDKs.</li>
+        <li><strong>No Ads or Tracking:</strong> Munib does not display third-party advertisements and does not track you across other apps or websites.</li>
+        <li><strong>Device Backups:</strong> Depending on your Android or iOS system settings, your operating system's standard device backup service (such as Google Backup / Android <code>allowBackup</code> or iCloud Backup) may back up local app data according to your device settings and that OS provider's privacy policy.</li>
+      </ul>
+    </section>
+
+    <section id="sharing-backups">
+      <h2>5. Sharing, Printing, and Backups</h2>
+      <p>
+        Munib includes features that allow you to print or share invoices, barcode labels, or database backups (<code>.db</code> files) using your device's native print and share sheets:
+      </p>
+      <ul>
+        <li>Sharing or exporting is strictly initiated by you.</li>
+        <li>If you share an invoice, label, or backup file through a third-party app (such as WhatsApp, email, or a cloud drive), that third party's privacy policy governs how they handle the shared file.</li>
+        <li>Store exported <code>.db</code> backup files securely, as they contain an unencrypted copy of your local business database.</li>
+      </ul>
+    </section>
+
+    <section id="retention-controls">
+      <h2>6. Data Retention and Your Controls (Deletion)</h2>
+      <p>
+        Because your data is stored locally on your device, you remain in full control of it at all times:
+      </p>
+      <ul>
+        <li><strong>Edit or Delete Records:</strong> You can edit or remove products, parties, and other records directly within the App.</li>
+        <li><strong>Export &amp; Restore:</strong> You can export a backup or restore from a previous backup in <strong>More &rarr; Settings</strong>.</li>
+        <li><strong>Delete All Data:</strong> You can permanently erase all locally stored business data at any time via <strong>More &rarr; Settings &rarr; Clear all data</strong>, or by uninstalling the App from your device.</li>
+      </ul>
+    </section>
+
+    <section id="childrens-privacy">
+      <h2>7. Children's Privacy</h2>
+      <p>
+        Munib is a business management application intended for shop owners and business operators, and is not directed to children under the age of 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children.
+      </p>
+    </section>
+
+    <section id="policy-changes">
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        If future updates introduce new features (such as optional cloud backup or online sync), we will update this Privacy Policy and revise the <strong>Effective Date</strong> above before enabling any new data collection.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have any questions or requests regarding this Privacy Policy, please contact:
+      </p>
+      <ul>
+        <li><strong>Developer / Publisher:</strong> [Developer or Company Name]</li>
+        <li><strong>Email:</strong> <a href="mailto:your-support-email@example.com">[your-support-email@example.com]</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
