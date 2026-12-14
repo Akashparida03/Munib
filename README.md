@@ -1,9 +1,9 @@
 # Privacy Policy for Munib
 
 **Effective Date:** December 15, 2026  
-**Developer / Publisher:** [Developer or Company Name]  
+**Developer / Publisher:** absolution  
 **Application:** Munib (`com.absolution.munib`)  
-**Contact Email:** [your-support-email@example.com]
+**Contact Email:** 
 
 ---
 
@@ -83,5 +83,5 @@ If future updates introduce new features (such as optional cloud backup or onlin
 
 If you have any questions or requests regarding this Privacy Policy, please contact:
 
-- **Developer / Publisher:** [Developer or Company Name]
-- **Email:** [your-support-email@example.com]
+- **Developer / Publisher:** absolution
+- **Email:** 
